@@ -1,0 +1,30 @@
+# Data
+data/*.csv
+data/*.json
+!data/README.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Airflow
+airflow.cfg
+airflow.db
+logs/
+
+# GCP credentials -- never commit these
+*service-account*.json
+*credentials*.json
+*.pem
+*.key
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

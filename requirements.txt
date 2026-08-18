@@ -1,0 +1,26 @@
+# Core runtime dependencies actually imported by this project's code.
+# No exact pinned versions are specified beyond a minimum where the API
+# used requires it -- the original project did not save a frozen
+# environment, so precise versions used at the time are unknown (Python
+# 3.12 was used on at least one development machine, per a screenshot in
+# the original report).
+
+google-cloud-pubsub>=2.0
+google-cloud-storage>=2.0
+
+# Needed only if you run the Airflow DAGs in dags/ (locally or via Cloud
+# Composer). Not required to run src/publisher.ipynb or src/subscriber.py
+# on their own.
+apache-airflow>=2.4
+apache-airflow-providers-google>=10.0
+
+# Needed only to open/run src/publisher.ipynb and the notebooks in
+# experiments/.
+jupyter
+
+# --- Not required by any code in this repo, listed for context only ---
+# BigQuery analysis (sql/business_queries.sql) was run directly in the
+# BigQuery console/UI, not through a Python client library.
+# Visualization (Looker Studio) and the automated email report (Google
+# Apps Script, see docs/apps_script_send_report.gs) are configured through
+# their respective web UIs and do not require a Python package.
